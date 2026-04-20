@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>데일리6시뉴스TV 오피셜 문의</title>
+</head>
+<body>
+    <script>
+        window.onload = function() {
+            var phoneNumber = "010-8217-7845";
+            var message = "데일리6시뉴스TV 공식 SMS 핫링크입니다. 문의를 원하시면 전송하기를 터치해주세요";
+            
+            var smsUrl = "sms:" + phoneNumber + "?body=" + encodeURIComponent(message);
+            
+            var newWindow = window.open(smsUrl, '_blank');
+            
+            if (!newWindow) {
+                window.location.href = smsUrl;
+            }
+        };
+    </script>
+</body>
+</html>
